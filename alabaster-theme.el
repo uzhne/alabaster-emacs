@@ -2,8 +2,8 @@
 
 ;; Author: Chris Etheridge (theme originally by Nikita Tonsky)
 ;; URL: https://github.com/chris-etheridge/alabaster-emacs
-;; Package-Version: 20160525.0001
-;; Version: 1.0
+;; Package-Version: 20251127.0001
+;; Version: 1.1
 
 ;;; Commentary:
 ;;
@@ -11,7 +11,7 @@
 ;; Source: <https://github.com/tonsky/alabaster-lighttable-skin>
 
 (deftheme alabaster
-  "Alabster skin.")
+  "Alabaster skin.")
 
 (let ((selection-color (if (featurep 'ns) "ns_selection_color" "#C9D0D9"))
       (highlight-color "#EEE00A")
@@ -110,4 +110,4 @@
 
 (provide-theme 'alabaster)
 
-;;; espresso-theme.el ends here
+;;; alabaster-theme.el ends here
